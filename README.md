@@ -6,8 +6,8 @@ BeyondMaps is a smart tourism platform designed to help travelers discover perso
 
 ## 👥 Team
 
-* Gun Agrawal
 * Ridhima Singh
+* Gun Agrawal
 * Nitya Bhardwaj
 * Arpita Bansal
 * Divija Girdhar
